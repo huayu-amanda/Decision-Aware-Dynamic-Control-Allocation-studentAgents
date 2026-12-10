@@ -1,0 +1,204 @@
+{
+  "kc": "lists",
+  "kc_name": "List operations",
+  "language": "Python",
+  "annotation_scope": "question",
+  "annotation_source": "model_generated",
+  "questions": [
+    {
+      "id": "LIST01",
+      "title": "Get First and Last List Items",
+      "description": "Write a function first_and_last(numbers) that takes a non-empty list of numbers and returns a new list containing the first and last elements, in that order.",
+      "examples": [
+        {
+          "input": "first_and_last([10, 20, 30])",
+          "output": [
+            10,
+            30
+          ]
+        },
+        {
+          "input": "first_and_last([5])",
+          "output": [
+            5,
+            5
+          ]
+        }
+      ],
+      "primary_kcs": [
+        "lists"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [],
+      "prerequisites": [
+        "List indexing",
+        "Function return value"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "LIST02",
+      "title": "Append One Element",
+      "description": "Write a function add_item(items, item) that returns a new list containing all elements in items, with item appended at the end. Do not modify the original list.",
+      "examples": [
+        {
+          "input": "add_item([1, 2], 3)",
+          "output": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "input": "add_item([], 5)",
+          "output": [
+            5
+          ]
+        }
+      ],
+      "primary_kcs": [
+        "lists"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [
+        "LIST01"
+      ],
+      "prerequisites": [
+        "List creation",
+        "List append",
+        "Function return value"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "LIST03",
+      "title": "Count Target Element",
+      "description": "Write a function count_target(items, target) that uses a loop to count and return how many times target appears in items. Return 0 for an empty list.",
+      "examples": [
+        {
+          "input": "count_target([2, 1, 2, 3, 2], 2)",
+          "output": 3
+        },
+        {
+          "input": "count_target([], 2)",
+          "output": 0
+        }
+      ],
+      "primary_kcs": [
+        "lists",
+        "loops",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "medium",
+      "prerequisite_ids": [
+        "LIST01",
+        "L03"
+      ],
+      "prerequisites": [
+        "List traversal",
+        "Conditional checks",
+        "Counter pattern"
+      ],
+      "difficulty_rank": 2,
+      "foundational": false
+    },
+    {
+      "id": "LIST04",
+      "title": "Remove Duplicates",
+      "description": "Write a function remove_duplicates(numbers) that takes a list of integers and returns a new list with duplicates removed. Keep the first occurrence order of each element and do not modify the original list.",
+      "examples": [
+        {
+          "input": "remove_duplicates([3, 1, 3, 2, 1])",
+          "output": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "input": "remove_duplicates([])",
+          "output": []
+        }
+      ],
+      "primary_kcs": [
+        "lists",
+        "loops",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "medium_hard",
+      "prerequisite_ids": [
+        "LIST02",
+        "LIST03"
+      ],
+      "prerequisites": [
+        "List traversal",
+        "Membership checks",
+        "List append"
+      ],
+      "difficulty_rank": 3,
+      "foundational": false
+    },
+    {
+      "id": "LIST05",
+      "title": "Merge Sorted Lists",
+      "description": "Write a function merge_sorted(a, b). The integers in both input lists are already sorted in ascending order. Use loops to merge them into a new ascending list and return it. Keep duplicates, do not modify inputs, and do not call sort() or sorted().",
+      "examples": [
+        {
+          "input": "merge_sorted([1, 3, 5], [2, 3, 6])",
+          "output": [
+            1,
+            2,
+            3,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "input": "merge_sorted([], [1, 2])",
+          "output": [
+            1,
+            2
+          ]
+        }
+      ],
+      "primary_kcs": [
+        "lists",
+        "loops",
+        "conditionals",
+        "variables"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "challenge",
+      "prerequisite_ids": [
+        "LIST02",
+        "LIST03"
+      ],
+      "prerequisites": [
+        "List indexing",
+        "Loop constructs",
+        "Conditional checks",
+        "Variable update"
+      ],
+      "difficulty_rank": 4,
+      "foundational": false
+    }
+  ]
+}

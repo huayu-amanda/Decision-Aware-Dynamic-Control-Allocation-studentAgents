@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Control Allocation Pilot Report</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #e9eef6;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #172033;
+    }
+
+    .slide {
+      position: relative;
+      width: 1600px;
+      height: 900px;
+      margin: 0 auto 28px auto;
+      background: #f7f9fc;
+      border: 1px solid #d5deea;
+      box-shadow: 0 10px 24px rgba(27, 38, 59, 0.12);
+    }
+
+    .t {
+      position: absolute;
+      white-space: pre-wrap;
+      line-height: 1.28;
+    }
+
+    .shape {
+      position: absolute;
+      border-radius: 16px;
+    }
+
+    .circle {
+      position: absolute;
+      border-radius: 999px;
+    }
+
+    .line {
+      position: absolute;
+      background: transparent;
+    }
+
+    .img {
+      position: absolute;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F7F9FC">
+    <div class="shape" data-pptx-type="shape" data-fill="#0F2747" data-line="#0F2747"
+      style="left:0px; top:0px; width:1600px; height:170px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="30" data-color="#FFFFFF" data-bold="true"
+      style="left:92px; top:34px; width:1020px; height:96px;">
+      Dynamic Control Allocation Pilot 分析报告
+    </div>
+
+    <div class="t" data-pptx-type="text" data-font-size="18" data-color="#BFD3F2"
+      style="left:96px; top:124px; width:980px; height:30px;">
+      两名模拟学生轨迹分析、策略解释与真实日志对照
+    </div>
+
+    <img class="img" data-pptx-type="image" src="assets/agent4edu-slides-preview.png"
+      style="left:1140px; top:26px; width:390px; height:126px;" alt="preview" />
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D7E0EC"
+      style="left:90px; top:220px; width:1420px; height:620px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="34" data-color="#12243E" data-bold="true"
+      style="left:130px; top:268px; width:900px; height:56px;">
+      本次报告回答 4 个关键问题
+    </div>
+
+    <div class="circle" data-pptx-type="shape" data-fill="#2D7FF9" data-line="#2D7FF9"
+      style="left:136px; top:350px; width:26px; height:26px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="26" data-color="#172033"
+      style="left:178px; top:344px; width:1260px; height:42px;">
+      每一步为什么选这个控制策略？
+    </div>
+
+    <div class="circle" data-pptx-type="shape" data-fill="#2D7FF9" data-line="#2D7FF9"
+      style="left:136px; top:418px; width:26px; height:26px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="26" data-color="#172033"
+      style="left:178px; top:412px; width:1260px; height:42px;">
+      学生选题到底由谁决定，如何决定？
+    </div>
+
+    <div class="circle" data-pptx-type="shape" data-fill="#2D7FF9" data-line="#2D7FF9"
+      style="left:136px; top:486px; width:26px; height:26px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="26" data-color="#172033"
+      style="left:178px; top:480px; width:1260px; height:42px;">
+      A/B 两名学生为什么会出现不同选题轨迹？
+    </div>
+
+    <div class="circle" data-pptx-type="shape" data-fill="#2D7FF9" data-line="#2D7FF9"
+      style="left:136px; top:554px; width:26px; height:26px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="26" data-color="#172033"
+      style="left:178px; top:548px; width:1260px; height:42px;">
+      实际学生日志与本次演示结果能否共同支持“策略有效”？
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#C8DCF9"
+      style="left:130px; top:642px; width:1340px; height:150px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="24" data-color="#1A3A6B" data-bold="true"
+      style="left:164px; top:678px; width:1270px; height:90px;">
+      核心结论预览：系统“会动态切换”，但当前证据仍属于 method demonstration，尚不足以证明真实学习效果提升。
+    </div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F8FAFD">
+    <div class="t" data-pptx-type="text" data-font-size="42" data-color="#10253F" data-bold="true"
+      style="left:80px; top:44px; width:980px; height:64px;">
+      2. 决策架构：谁在决定什么
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:80px; top:112px; width:280px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#D2E2FB"
+      style="left:90px; top:170px; width:450px; height:190px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="25" data-color="#1A3A6B" data-bold="true"
+      style="left:120px; top:206px; width:390px; height:42px;">
+      第一层：Control Policy
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="21" data-color="#1A3A6B"
+      style="left:120px; top:252px; width:390px; height:90px;">
+      输入 state 与候选题，输出
+      control 模式 + candidate_ids
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:575px; top:170px; width:450px; height:190px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="25" data-color="#116B48" data-bold="true"
+      style="left:606px; top:206px; width:390px; height:42px;">
+      第二层：Task Selection
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="21" data-color="#116B48"
+      style="left:606px; top:252px; width:390px; height:90px;">
+      在 candidate_ids 内按学生偏好
+      选出 selected_id
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFF5DF" data-line="#F2D8A5"
+      style="left:1060px; top:170px; width:450px; height:190px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="25" data-color="#8A5A00" data-bold="true"
+      style="left:1090px; top:206px; width:390px; height:42px;">
+      执行与回写
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="21" data-color="#8A5A00"
+      style="left:1090px; top:252px; width:390px; height:90px;">
+      生成作答结果、记录 confidence，
+      更新下一步 policy_state
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#7CA6E8" data-line-width="3"
+      style="left:540px; top:264px; width:32px; height:0px;"></div>
+    <div class="line" data-pptx-type="line" data-line="#7CA6E8" data-line-width="3"
+      style="left:1024px; top:264px; width:32px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:410px; width:1420px; height:420px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="30" data-color="#12243E" data-bold="true"
+      style="left:122px; top:442px; width:880px; height:50px;">
+      关键可追溯字段（每一步都记录）
+    </div>
+
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#1B2E49"
+      style="left:124px; top:504px; width:1320px; height:280px;">
+      - policy_state: mastery / uncertainty / alignment / selection_quality
+      - decision: control, support, candidate_ids
+      - selection: selected_id, selection_reason, selected_difficulty, selected_foundational
+      - result: outcome, reported_confidence, updated_state
+      
+      因此：每一步都可以回答“为什么这么分配控制”和“为什么选这道题”。
+    </div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F7FAFF">
+    <div class="t" data-pptx-type="text" data-font-size="42" data-color="#0F2747" data-bold="true"
+      style="left:80px; top:44px; width:980px; height:64px;">
+      3. 学生 Profile：真实画像 + 模拟行为设定
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:80px; top:112px; width:420px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:164px; width:700px; height:664px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#162A46" data-bold="true"
+      style="left:126px; top:198px; width:640px; height:46px;">
+      Base Student 5（真实数据）
+    </div>
+
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#1A314F"
+      style="left:126px; top:260px; width:640px; height:500px;">
+      - activity_ratio = 0.0436（偏高活跃）
+      - diversity_ratio = 0.0546（知识覆盖偏窄）
+      - success_rate = 0.8444（历史正确率高）
+      - ability_value = 0.492（中等能力）
+      - preference = leng-chi's law
+      
+      日志统计：
+      - 实际作答 45 次
+      - 最高频概念：Leng-Chi's Law（11 次）
+      - 领域：Physics 概念题
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#C8DCF9"
+      style="left:840px; top:164px; width:670px; height:312px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="27" data-color="#1A3A6B" data-bold="true"
+      style="left:874px; top:198px; width:600px; height:46px;">
+      student_5_A（模拟）
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#1A3A6B"
+      style="left:874px; top:252px; width:600px; height:200px;">
+      - confidence tendency: overestimate
+      - selection preference: prefer_challenge
+      - 行为描述：更容易高估信心，偏爱挑战题
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:840px; top:516px; width:670px; height:312px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="27" data-color="#116B48" data-bold="true"
+      style="left:874px; top:550px; width:600px; height:46px;">
+      student_5_B（模拟）
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#116B48"
+      style="left:874px; top:604px; width:600px; height:200px;">
+      - confidence tendency: underestimate
+      - selection preference: practice_weak_topics
+      - 行为描述：更保守评估自己，倾向补弱
+    </div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F9FAFD">
+    <div class="t" data-pptx-type="text" data-font-size="42" data-color="#0F2747" data-bold="true"
+      style="left:80px; top:44px; width:1200px; height:64px;">
+      4. Control Policy Path: Why Each Step Uses This Control Mode
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:80px; top:112px; width:560px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:164px; width:1420px; height:668px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#C8DCF9"
+      style="left:126px; top:214px; width:412px; height:500px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#1A3A6B" data-bold="true"
+      style="left:156px; top:246px; width:350px; height:44px;">
+      Step 1-3
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#1A3A6B"
+      style="left:156px; top:302px; width:348px; height:380px;">
+      Shared Control shared_control
+      
+      Trigger Conditions:
+      - uncertainty remains high
+      - insufficient evidence for strong delegation
+      
+      Outcome:
+      - both A/B start with conservative allocation
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:592px; top:214px; width:412px; height:500px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#116B48" data-bold="true"
+      style="left:622px; top:246px; width:350px; height:44px;">
+      Step 4-11
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#116B48"
+      style="left:622px; top:302px; width:348px; height:380px;">
+      Learner-led learner_led
+      
+      Trigger Conditions:
+      - uncertainty drops to low
+      - mastery / selection_quality stays strong
+      
+      Outcome:
+      - sustained delegation over many steps
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFF5DF" data-line="#F2D8A5"
+      style="left:1058px; top:214px; width:412px; height:500px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#8A5A00" data-bold="true"
+      style="left:1088px; top:246px; width:350px; height:44px;">
+      Step 12
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#8A5A00"
+      style="left:1088px; top:302px; width:348px; height:380px;">
+      AI Control ai_control
+      
+      Trigger Conditions:
+      - only 1 candidate task remains
+      - single-task rule is activated
+      
+      Outcome:
+      - terminal convergence, not a sudden ability jump
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#84AEEB" data-line-width="2"
+      style="left:538px; top:460px; width:52px; height:0px;"></div>
+    <div class="line" data-pptx-type="line" data-line="#84AEEB" data-line-width="2"
+      style="left:1004px; top:460px; width:52px; height:0px;"></div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F8FAFD">
+    <div class="t" data-pptx-type="text" data-font-size="42" data-color="#0F2747" data-bold="true"
+      style="left:80px; top:44px; width:1300px; height:64px;">
+      5. 选题轨迹：谁选题，为什么会这么选
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:80px; top:112px; width:520px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:164px; width:1420px; height:668px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#12243E" data-bold="true"
+      style="left:124px; top:200px; width:1320px; height:46px;">
+      双层决策顺序：Policy 先限范围，Selection 再定具体题目
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#C8DCF9"
+      style="left:122px; top:270px; width:650px; height:510px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="26" data-color="#1A3A6B" data-bold="true"
+      style="left:152px; top:304px; width:588px; height:42px;">
+      A：prefer_challenge
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#1A3A6B"
+      style="left:152px; top:358px; width:588px; height:382px;">
+      - 在 candidate_ids 内优先 challenge / medium_hard
+      - 早期更常选中高难：V04, C04, L04
+      - selection_reason 持续显示“倾向较高难度”
+      
+      结论：
+      A 的轨迹差异主要由挑战偏好驱动
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:828px; top:270px; width:650px; height:510px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="26" data-color="#116B48" data-bold="true"
+      style="left:858px; top:304px; width:588px; height:42px;">
+      B：practice_weak_topics
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#116B48"
+      style="left:858px; top:358px; width:588px; height:382px;">
+      - 本应按薄弱知识点打分选择
+      - 但本次任务概念为 Python，画像知识为 Physics
+      - 概念不匹配时，评分退化为 0，排序偏 foundational
+      - 因而前段更常选基础题：V01,V02,C01,C02,L01,L02
+      
+      结论：
+      B 在本次更像“基础题优先”而非精准补弱
+    </div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F7F9FC">
+    <div class="t" data-pptx-type="text" data-font-size="42" data-color="#0F2747" data-bold="true"
+      style="left:80px; top:44px; width:1400px; height:64px;">
+      6. 真实学生做题 vs 演示做题：综合对照
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:80px; top:112px; width:600px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:164px; width:1420px; height:668px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#C8DCF9"
+      style="left:122px; top:214px; width:650px; height:560px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#1A3A6B" data-bold="true"
+      style="left:154px; top:248px; width:580px; height:44px;">
+      真实学生日志（student 5）
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#1A3A6B"
+      style="left:154px; top:304px; width:580px; height:430px;">
+      - 实际作答次数：45
+      - 总体正确率：0.8444
+      - 高频概念：Leng-Chi's Law（11 次）
+      - 领域：Physics
+      
+      说明：
+      这是“真实学习历史”的来源
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:828px; top:214px; width:650px; height:560px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="28" data-color="#116B48" data-bold="true"
+      style="left:860px; top:248px; width:580px; height:44px;">
+      本次演示轨迹（A/B）
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="22" data-color="#116B48"
+      style="left:860px; top:304px; width:580px; height:430px;">
+      - 每个 agent 15 步
+      - 概念分布：variables/conditionals/loops = 5/5/5
+      - 难度分布：basic 6, medium 3, challenge 3, medium_hard 3
+      - 成功率：A=1.0, B=1.0
+      
+      说明：
+      这是“方法演示轨迹”，不是最终教学效果验证
+    </div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F8FAFD">
+    <div class="t" data-pptx-type="text" data-font-size="42" data-color="#0F2747" data-bold="true"
+      style="left:80px; top:44px; width:1280px; height:64px;">
+      7. 合理性、局限性与风险评估
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:80px; top:112px; width:480px; height:0px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:164px; width:1420px; height:668px;"></div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:122px; top:206px; width:430px; height:578px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="27" data-color="#116B48" data-bold="true"
+      style="left:154px; top:242px; width:366px; height:44px;">
+      合理性
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="21" data-color="#116B48"
+      style="left:154px; top:300px; width:366px; height:448px;">
+      - 控制权确实动态切换
+      - 每一步都有可解释字段
+      - 轨迹可复现可回放
+      - 适合作为方法演示与系统调试
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFF5DF" data-line="#F2D8A5"
+      style="left:588px; top:206px; width:430px; height:578px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="27" data-color="#8A5A00" data-bold="true"
+      style="left:620px; top:242px; width:366px; height:44px;">
+      局限性
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="21" data-color="#8A5A00"
+      style="left:620px; top:300px; width:366px; height:448px;">
+      - outcome 过于理想（几乎全对）
+      - alignment 仍难触发有效分流
+      - A/B 差异更多来自设定而非真实学习反馈
+      - 真实画像与任务域存在错位
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#F2EEFF" data-line="#D9CCFB"
+      style="left:1054px; top:206px; width:424px; height:578px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="27" data-color="#5A43B3" data-bold="true"
+      style="left:1086px; top:242px; width:360px; height:44px;">
+      风险
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="21" data-color="#5A43B3"
+      style="left:1086px; top:300px; width:360px; height:448px;">
+      - 可能高估 learner-led 收益
+      - 对失败样本敏感性不足
+      - 对真实教学环境外推风险较高
+      - 需要更严格对照实验支撑
+    </div>
+  </section>
+
+  <section class="slide" data-pptx-type="slide" data-width="1600" data-height="900" data-background="#F7F9FC">
+    <div class="shape" data-pptx-type="shape" data-fill="#0F2747" data-line="#0F2747"
+      style="left:0px; top:0px; width:1600px; height:160px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="44" data-color="#FFFFFF" data-bold="true"
+      style="left:82px; top:48px; width:1120px; height:64px;">
+      8. 结论与下一步计划
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFFFFF" data-line="#D5DEEA"
+      style="left:90px; top:210px; width:1420px; height:620px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="30" data-color="#12243E" data-bold="true"
+      style="left:126px; top:248px; width:1280px; height:48px;">
+      结论：机制已跑通，证据等级仍在原型阶段
+    </div>
+
+    <div class="line" data-pptx-type="line" data-line="#2D7FF9" data-line-width="3"
+      style="left:126px; top:310px; width:960px; height:0px;"></div>
+
+    <div class="t" data-pptx-type="text" data-font-size="23" data-color="#1B2E49"
+      style="left:126px; top:338px; width:1328px; height:182px;">
+      - 这次验证了控制策略、选题器、状态回写的全链路可运行。
+      - 动态控制“存在且可解释”，但主要由规则触发，不足以直接说明教学效果提升。
+      - 下一阶段应把“方法演示”升级为“实证验证”。
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EEF5FF" data-line="#C8DCF9"
+      style="left:126px; top:548px; width:426px; height:240px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="24" data-color="#1A3A6B" data-bold="true"
+      style="left:152px; top:580px; width:372px; height:40px;">
+      下一步 1
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="20" data-color="#1A3A6B"
+      style="left:152px; top:628px; width:372px; height:128px;">
+      引入真实 outcome 波动，
+      不再将 score 固定为高正确率
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#EAF9F2" data-line="#CDEFD9"
+      style="left:586px; top:548px; width:426px; height:240px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="24" data-color="#116B48" data-bold="true"
+      style="left:612px; top:580px; width:372px; height:40px;">
+      下一步 2
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="20" data-color="#116B48"
+      style="left:612px; top:628px; width:372px; height:128px;">
+      让 alignment 真正参与
+      控制分流与 support 触发
+    </div>
+
+    <div class="shape" data-pptx-type="shape" data-fill="#FFF5DF" data-line="#F2D8A5"
+      style="left:1046px; top:548px; width:426px; height:240px;"></div>
+    <div class="t" data-pptx-type="text" data-font-size="24" data-color="#8A5A00" data-bold="true"
+      style="left:1072px; top:580px; width:372px; height:40px;">
+      下一步 3
+    </div>
+    <div class="t" data-pptx-type="text" data-font-size="20" data-color="#8A5A00"
+      style="left:1072px; top:628px; width:372px; height:128px;">
+      统一真实画像与任务概念空间，
+      进行同域对照实验
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+{
+  "kc": "variables",
+  "kc_name": "Variables and Arithmetic",
+  "questions": [
+    {
+      "id": "V01",
+      "title": "Add Two Numbers",
+      "description": "Write a function add(a, b) that takes two numbers and returns their sum.",
+      "examples": [
+        {
+          "input": "add(8, 5)",
+          "output": 13
+        }
+      ],
+      "primary_kcs": [
+        "variables"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisites": [
+        "Function definition",
+        "Addition"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "V02",
+      "title": "Compute Rectangle Area",
+      "description": "Write a function rectangle_area(length, width) that takes a rectangle's length and width and returns its area. Assume both values are positive.",
+      "examples": [
+        {
+          "input": "rectangle_area(10, 4)",
+          "output": 40
+        }
+      ],
+      "primary_kcs": [
+        "variables"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisites": [
+        "Function definition",
+        "Multiplication"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "V03",
+      "title": "Share Candies Evenly",
+      "description": "Write a function share_candies(candies, students). Distribute candies evenly among students and return a tuple: (candies_per_student, remainder). Assume candies is a non-negative integer and students is a positive integer.",
+      "examples": [
+        {
+          "input": "share_candies(17, 5)",
+          "output": [
+            3,
+            2
+          ]
+        }
+      ],
+      "primary_kcs": [
+        "variables"
+      ],
+      "related_kcs": [
+        "functions",
+        "tuples"
+      ],
+      "difficulty": "medium",
+      "prerequisites": [
+        "Function return value",
+        "Integer division",
+        "Modulo",
+        "Tuple"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 2,
+      "foundational": false
+    },
+    {
+      "id": "V04",
+      "title": "Convert Seconds to Time",
+      "description": "Write a function convert_seconds(seconds) that converts a non-negative integer number of seconds into hours, minutes, and seconds, and returns (hours, minutes, seconds). Minutes and seconds should both be less than 60.",
+      "examples": [
+        {
+          "input": "convert_seconds(3675)",
+          "output": [
+            1,
+            1,
+            15
+          ]
+        }
+      ],
+      "primary_kcs": [
+        "variables"
+      ],
+      "related_kcs": [
+        "functions",
+        "tuples"
+      ],
+      "difficulty": "challenge",
+      "prerequisites": [
+        "Variable assignment",
+        "Integer division",
+        "Modulo",
+        "Tuple"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 4,
+      "foundational": false
+    },
+    {
+      "id": "V05",
+      "title": "Compute Discounted Total",
+      "description": "Write a function discounted_total(price, quantity, discount_percent). First compute the total price, then apply the percentage discount specified by discount_percent, and return the discounted total. Assume price is non-negative, quantity is a non-negative integer, and discount_percent is between 0 and 100.",
+      "examples": [
+        {
+          "input": "discounted_total(20, 3, 10)",
+          "output": 54.0
+        }
+      ],
+      "primary_kcs": [
+        "variables"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "medium_hard",
+      "prerequisite_ids": [
+        "V01",
+        "V02"
+      ],
+      "prerequisites": [
+        "Variable assignment",
+        "Arithmetic operations",
+        "Percentage calculation"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 3,
+      "foundational": false
+    }
+  ]
+}

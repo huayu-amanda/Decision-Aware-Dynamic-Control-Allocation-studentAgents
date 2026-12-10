@@ -1,0 +1,82 @@
+{
+  "domain": "Java programming",
+  "source": "User-provided Java method",
+  "tasks": [
+    {
+      "task_id": "JAVA_PLUSOUT_001",
+      "title": "plusOut",
+      "prompt": "Given a String str and a String word, write or analyze a method named plusOut that keeps every occurrence of word in str and replaces every character not belonging to an occurrence of word with '+'. The word is assumed to be non-empty. For example: plusOut('12xyyz3', 'xy') returns '++xy+++'.",
+      "provided_code": "public String plusOut(String str, String word)\n{\n    String newString = \"\";\n    int n = str.length();\n    int w = word.length();\n    int i = 0;\n    while(i < n)\n    {\n        if (str.substring(i).startsWith(word))\n        {\n            newString = newString + word;\n            i = i + w;\n        }\n        else\n        {\n            newString = newString + \"+\";\n            i = i + 1;\n        }\n    }\n    return newString;\n}",
+      "target_type": "code_analysis",
+      "answer": "The method preserves each matched occurrence of word and replaces all characters outside those occurrences with '+'.",
+      "analysis": "The method scans str from left to right with i. At each position, startsWith(word) checks whether word begins at i. If it matches, the method appends word and increments i by word.length(); otherwise, it appends '+' and increments i by one character.",
+      "assumptions": [
+        "word is not empty",
+        "Every character in str is processed exactly once"
+      ],
+      "primary_kcs": [
+        "while_loop",
+        "string_operations",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables_and_updates",
+        "string_concatenation"
+      ],
+      "prerequisites": [
+        "string_basics",
+        "while_loop_basics",
+        "if_else_basics",
+        "variables_and_updates",
+        "string_concatenation"
+      ],
+      "difficulty": "medium",
+      "difficulty_rank": 2,
+      "foundational": false,
+      "estimated_time_minutes": 8,
+      "annotation_status": "model_suggested",
+      "source_label": "user_provided"
+    },
+    {
+      "task_id": "JAVA_PLUSOUT_002",
+      "title": "plusOut using indexOf and StringBuilder",
+      "prompt": "Analyze or implement the plusOut method using indexOf and StringBuilder. Given a String str and a non-empty String word, preserve every occurrence of word and replace every character outside those occurrences with '+'.",
+      "provided_code": "public String plusOut(String str, String word)\n{\nint len = str.length();\nint wLen = word.length();\nint pos = str.indexOf(word);\nint i = 0;\nStringBuilder stbuild = new StringBuilder(len);\nwhile(pos != -1)\n{\nwhile(i < pos)\n{\nstbuild.append('+');\ni++;\n}\nstbuild.append(word);\ni = pos + wLen;\npos = str.indexOf(word, i);\n}\nfor(; i < len; i++)\nstbuild.append('+');\nreturn stbuild.toString();\n}",
+      "target_type": "code_analysis",
+      "answer": "The method uses indexOf to locate word occurrences, StringBuilder to construct the result, nested loops to fill the unmatched prefix/suffix regions, and returns the transformed String.",
+      "analysis": "pos is the position of the next occurrence. The inner while appends one '+' for each character before pos. The word is appended unchanged, i advances past it, and indexOf(word, i) finds the next occurrence. The final for-loop replaces any remaining unmatched characters at the end.",
+      "assumptions": [
+        "word is not empty",
+        "Overlapping word occurrences are not reused",
+        "indexOf(word, i) resumes searching from i"
+      ],
+      "primary_kcs": [
+        "string_operations",
+        "nested_loops",
+        "while_loop",
+        "string_builder"
+      ],
+      "related_kcs": [
+        "for_loop",
+        "variables_and_updates",
+        "indexof_operations",
+        "string_concatenation"
+      ],
+      "prerequisites": [
+        "string_basics",
+        "while_loop_basics",
+        "for_loop_basics",
+        "nested_loops",
+        "variables_and_updates",
+        "string_builder_basics",
+        "indexof_operation"
+      ],
+      "difficulty": "challenge",
+      "difficulty_rank": 3,
+      "foundational": false,
+      "estimated_time_minutes": 12,
+      "annotation_status": "model_suggested",
+      "source_label": "user_provided"
+    }
+  ]
+}

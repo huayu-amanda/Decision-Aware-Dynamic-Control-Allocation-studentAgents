@@ -1,0 +1,194 @@
+{
+  "kc": "functions",
+  "kc_name": "Functions",
+  "language": "Python",
+  "annotation_scope": "question",
+  "annotation_source": "model_generated",
+  "questions": [
+    {
+      "id": "FUNC01",
+      "title": "Define Square Function",
+      "description": "Write a function square(n) that takes a number and returns its square. Use return to provide the result instead of printing it.",
+      "examples": [
+        {
+          "input": "square(4)",
+          "output": 16
+        },
+        {
+          "input": "square(-3)",
+          "output": 9
+        }
+      ],
+      "primary_kcs": [
+        "functions"
+      ],
+      "related_kcs": [
+        "variables"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [],
+      "prerequisites": [
+        "Function definition",
+        "Function parameters",
+        "return"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "FUNC02",
+      "title": "Greeting with Default Parameter",
+      "description": "Write a function welcome(name, greeting='Hello') that returns a string in the format 'Greeting, Name!'. Use the default value 'Hello' when greeting is not provided.",
+      "examples": [
+        {
+          "input": "welcome('Alice')",
+          "output": "Hello, Alice!"
+        },
+        {
+          "input": "welcome('Bob', 'Hi')",
+          "output": "Hi, Bob!"
+        }
+      ],
+      "primary_kcs": [
+        "functions"
+      ],
+      "related_kcs": [
+        "strings"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [
+        "FUNC01",
+        "STR02"
+      ],
+      "prerequisites": [
+        "Function parameters",
+        "Default parameters",
+        "String concatenation"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "FUNC03",
+      "title": "Compute Distance by Function Call",
+      "description": "First write square(n), which returns n squared. Then write squared_distance(x, y), which must call square and return the squared distance from point (x, y) to the origin, i.e., x squared plus y squared.",
+      "examples": [
+        {
+          "input": "squared_distance(3, 4)",
+          "output": 25
+        },
+        {
+          "input": "squared_distance(0, 0)",
+          "output": 0
+        }
+      ],
+      "primary_kcs": [
+        "functions"
+      ],
+      "related_kcs": [
+        "variables"
+      ],
+      "difficulty": "medium",
+      "prerequisite_ids": [
+        "FUNC01",
+        "V01"
+      ],
+      "prerequisites": [
+        "Function calls",
+        "Argument passing",
+        "Return values"
+      ],
+      "difficulty_rank": 2,
+      "foundational": false
+    },
+    {
+      "id": "FUNC04",
+      "title": "Filter Evens with Helper Function",
+      "description": "First write is_even(n) to determine whether integer n is even. Then write filter_evens(numbers), which calls is_even and returns a new list containing only even numbers from the original list while preserving order. Do not modify the original list.",
+      "examples": [
+        {
+          "input": "filter_evens([1, 2, 4, 7])",
+          "output": [
+            2,
+            4
+          ]
+        },
+        {
+          "input": "filter_evens([1, 3])",
+          "output": []
+        }
+      ],
+      "primary_kcs": [
+        "functions",
+        "loops",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "lists"
+      ],
+      "difficulty": "medium_hard",
+      "prerequisite_ids": [
+        "FUNC03",
+        "L03",
+        "LIST02"
+      ],
+      "prerequisites": [
+        "Function calls",
+        "Boolean return values",
+        "List traversal",
+        "Conditional checks"
+      ],
+      "difficulty_rank": 3,
+      "foundational": false
+    },
+    {
+      "id": "FUNC05",
+      "title": "Decompose and Summarize Primes",
+      "description": "First write is_prime(n) to determine whether integer n is prime. Then write prime_summary(numbers), which calls is_prime and returns a dictionary with two keys: 'primes' for a new list of all prime numbers from the original list (preserving order and duplicates), and 'count' for the length of that list. A prime is an integer greater than 1 that is divisible only by 1 and itself.",
+      "examples": [
+        {
+          "input": "prime_summary([2, 4, 3, 2, 1])",
+          "output": {
+            "primes": [
+              2,
+              3,
+              2
+            ],
+            "count": 3
+          }
+        },
+        {
+          "input": "prime_summary([0, 1, 4])",
+          "output": {
+            "primes": [],
+            "count": 0
+          }
+        }
+      ],
+      "primary_kcs": [
+        "functions",
+        "loops",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "lists",
+        "dictionaries"
+      ],
+      "difficulty": "challenge",
+      "prerequisite_ids": [
+        "FUNC04",
+        "L04"
+      ],
+      "prerequisites": [
+        "Function decomposition and calls",
+        "Prime number checks",
+        "List operations",
+        "Dictionary basics"
+      ],
+      "difficulty_rank": 4,
+      "foundational": false
+    }
+  ]
+}

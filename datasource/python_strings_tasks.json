@@ -1,0 +1,192 @@
+{
+  "kc": "strings",
+  "kc_name": "String Operations",
+  "language": "Python",
+  "annotation_scope": "question",
+  "annotation_source": "model_generated",
+  "questions": [
+    {
+      "id": "STR01",
+      "title": "Get First and Last Character",
+      "description": "Write a function first_and_last_char(text) that takes a non-empty string and returns a new string formed by concatenating its first and last characters.",
+      "examples": [
+        {
+          "input": "first_and_last_char('hello')",
+          "output": "ho"
+        },
+        {
+          "input": "first_and_last_char('a')",
+          "output": "aa"
+        }
+      ],
+      "primary_kcs": [
+        "strings"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [],
+      "prerequisites": [
+        "String indexing",
+        "String concatenation",
+        "Function return value"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "STR02",
+      "title": "Build Greeting String",
+      "description": "Write a function greet(name) that takes a name string and returns a greeting in the format 'Hello, Name!'.",
+      "examples": [
+        {
+          "input": "greet('Alice')",
+          "output": "Hello, Alice!"
+        },
+        {
+          "input": "greet('Bob')",
+          "output": "Hello, Bob!"
+        }
+      ],
+      "primary_kcs": [
+        "strings"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [],
+      "prerequisites": [
+        "String concatenation",
+        "Function parameters",
+        "Function return value"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "STR03",
+      "title": "Count a Specific Character",
+      "description": "Write a function count_char(text, target) that uses loops to count and return how many times the single character target appears in text. Case-sensitive. Return 0 if text is empty. Assume target has length 1.",
+      "examples": [
+        {
+          "input": "count_char('banana', 'a')",
+          "output": 3
+        },
+        {
+          "input": "count_char('Aa', 'a')",
+          "output": 1
+        },
+        {
+          "input": "count_char('', 'a')",
+          "output": 0
+        }
+      ],
+      "primary_kcs": [
+        "strings",
+        "loops",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "medium",
+      "prerequisite_ids": [
+        "STR01",
+        "L03"
+      ],
+      "prerequisites": [
+        "String traversal",
+        "Conditional checks",
+        "Counter pattern"
+      ],
+      "difficulty_rank": 2,
+      "foundational": false
+    },
+    {
+      "id": "STR04",
+      "title": "Remove Digits from String",
+      "description": "Write a function remove_digits(text) that returns a new string with all characters '0' to '9' removed from text, while preserving all other characters and their original order. Use loops.",
+      "examples": [
+        {
+          "input": "remove_digits('a1b23c')",
+          "output": "abc"
+        },
+        {
+          "input": "remove_digits('123')",
+          "output": ""
+        },
+        {
+          "input": "remove_digits('')",
+          "output": ""
+        }
+      ],
+      "primary_kcs": [
+        "strings",
+        "loops",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "medium_hard",
+      "prerequisite_ids": [
+        "STR02",
+        "STR03"
+      ],
+      "prerequisites": [
+        "String traversal",
+        "Character checks",
+        "String concatenation"
+      ],
+      "difficulty_rank": 3,
+      "foundational": false
+    },
+    {
+      "id": "STR05",
+      "title": "Compress Consecutive Characters",
+      "description": "Write a function compress_runs(text) that replaces each run of consecutive identical characters with that character followed by its count, and returns the result. For example, 'aaabb' becomes 'a3b2'. Use loops. Return an empty string for empty input. Assume the input contains only English letters and is case-sensitive.",
+      "examples": [
+        {
+          "input": "compress_runs('aaabbc')",
+          "output": "a3b2c1"
+        },
+        {
+          "input": "compress_runs('aAa')",
+          "output": "a1A1a1"
+        },
+        {
+          "input": "compress_runs('')",
+          "output": ""
+        }
+      ],
+      "primary_kcs": [
+        "strings",
+        "loops",
+        "conditionals",
+        "variables"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "challenge",
+      "prerequisite_ids": [
+        "STR03",
+        "STR04",
+        "L05"
+      ],
+      "prerequisites": [
+        "String traversal",
+        "Run-length counting",
+        "Conditional checks",
+        "Convert numbers to strings"
+      ],
+      "difficulty_rank": 4,
+      "foundational": false
+    }
+  ]
+}

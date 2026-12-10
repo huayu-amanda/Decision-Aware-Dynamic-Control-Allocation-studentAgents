@@ -1,0 +1,1210 @@
+[
+    {
+        "simulation_id": "student_5_A",
+        "base_student_id": 5,
+        "confidence_tendency": "overestimate",
+        "task_selection_preference": "prefer_challenge",
+        "num_steps": 12,
+        "final_outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "success_rate": 1.0,
+        "confidence_records": [
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            }
+        ],
+        "history": [
+            {
+                "step": 1,
+                "exercise_id": "V03",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "V03"
+                ],
+                "selected_id": "V03",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "medium",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "函数返回值",
+                    "整除",
+                    "取余",
+                    "元组"
+                ],
+                "policy_state": {
+                    "mastery": "unknown",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "unknown"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 0,
+                    "prediction_error": null,
+                    "signed_bias": null,
+                    "alignment": "unknown",
+                    "reason": "没有信心与结果记录。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 2,
+                "exercise_id": "V04",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "V04"
+                ],
+                "selected_id": "V04",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "challenge",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "变量赋值",
+                    "整除",
+                    "取余",
+                    "元组"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 1,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 1 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 3,
+                "exercise_id": "V05",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "V05"
+                ],
+                "selected_id": "V05",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "medium_hard",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "变量赋值",
+                    "四则运算",
+                    "百分比计算"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 1,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 1 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 4,
+                "exercise_id": "V01",
+                "true_concept": "variables",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "C01",
+                    "C02"
+                ],
+                "selected_id": "V01",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "函数定义",
+                    "加法"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 2,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 2 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 5,
+                "exercise_id": "C03",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V02",
+                    "C01",
+                    "C02",
+                    "C03"
+                ],
+                "selected_id": "C03",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "medium",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "比较运算",
+                    "if/elif/else"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 2,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 2 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 6,
+                "exercise_id": "C04",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V02",
+                    "C01",
+                    "C02",
+                    "C04"
+                ],
+                "selected_id": "C04",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "challenge",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "取余",
+                    "比较运算",
+                    "逻辑运算"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 3,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 3 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 7,
+                "exercise_id": "C05",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V02",
+                    "C01",
+                    "C02",
+                    "C05"
+                ],
+                "selected_id": "C05",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "medium_hard",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "多分支判断",
+                    "比较运算",
+                    "逻辑运算"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 3,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 3 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 8,
+                "exercise_id": "V02",
+                "true_concept": "variables",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V02",
+                    "C01",
+                    "C02",
+                    "L01"
+                ],
+                "selected_id": "V02",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "函数定义",
+                    "乘法"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 4,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 4 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 9,
+                "exercise_id": "C01",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "C01",
+                    "C02",
+                    "L01",
+                    "L02"
+                ],
+                "selected_id": "C01",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "比较运算",
+                    "布尔值",
+                    "函数返回值"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 4,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 4 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 10,
+                "exercise_id": "C02",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "C02",
+                    "L01",
+                    "L02"
+                ],
+                "selected_id": "C02",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "取余",
+                    "比较运算",
+                    "函数返回值"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 5,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 5 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 11,
+                "exercise_id": "L01",
+                "true_concept": "loops",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "L01",
+                    "L02"
+                ],
+                "selected_id": "L01",
+                "selection_reason": "学生倾向选择较高难度的题目。",
+                "selected_concept": "loops",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "变量赋值",
+                    "加法",
+                    "函数返回值"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "loops",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 5,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 5 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 12,
+                "exercise_id": "L02",
+                "true_concept": "loops",
+                "control": "ai_control",
+                "support": null,
+                "candidate_ids": [
+                    "L02"
+                ],
+                "selected_id": "L02",
+                "selection_reason": "目前只有一道可用题目。",
+                "selected_concept": "loops",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "while 循环",
+                    "变量更新",
+                    "列表添加元素"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "loops",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 6,
+                    "prediction_error": 0.009999999999999995,
+                    "signed_bias": -0.09999999999999998,
+                    "alignment": "unknown",
+                    "reason": "只有 6 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            }
+        ]
+    },
+    {
+        "simulation_id": "student_5_B",
+        "base_student_id": 5,
+        "confidence_tendency": "underestimate",
+        "task_selection_preference": "practice_weak_topics",
+        "num_steps": 12,
+        "final_outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "success_rate": 1.0,
+        "confidence_records": [
+            {
+                "confidence": 0.7,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.7,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.7,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.7,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.7,
+                "outcome": 1
+            },
+            {
+                "confidence": 0.7,
+                "outcome": 1
+            }
+        ],
+        "history": [
+            {
+                "step": 1,
+                "exercise_id": "V01",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "V03"
+                ],
+                "selected_id": "V01",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "函数定义",
+                    "加法"
+                ],
+                "policy_state": {
+                    "mastery": "unknown",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "unknown"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 0,
+                    "prediction_error": null,
+                    "signed_bias": null,
+                    "alignment": "unknown",
+                    "reason": "没有信心与结果记录。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 2,
+                "exercise_id": "V02",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V02",
+                    "V03",
+                    "V04"
+                ],
+                "selected_id": "V02",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "函数定义",
+                    "乘法"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 1,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 1 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 3,
+                "exercise_id": "V03",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V03",
+                    "V04",
+                    "V05"
+                ],
+                "selected_id": "V03",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "medium",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "函数返回值",
+                    "整除",
+                    "取余",
+                    "元组"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 1,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 1 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 4,
+                "exercise_id": "C01",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V04",
+                    "V05",
+                    "C01",
+                    "C02"
+                ],
+                "selected_id": "C01",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "比较运算",
+                    "布尔值",
+                    "函数返回值"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 2,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 2 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 5,
+                "exercise_id": "C02",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V04",
+                    "V05",
+                    "C02",
+                    "C03"
+                ],
+                "selected_id": "C02",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "取余",
+                    "比较运算",
+                    "函数返回值"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 2,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 2 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 6,
+                "exercise_id": "V04",
+                "true_concept": "variables",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V04",
+                    "V05",
+                    "C03",
+                    "C04"
+                ],
+                "selected_id": "V04",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "challenge",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "变量赋值",
+                    "整除",
+                    "取余",
+                    "元组"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 3,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 3 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 7,
+                "exercise_id": "V05",
+                "true_concept": "variables",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "V05",
+                    "C03",
+                    "C04",
+                    "C05"
+                ],
+                "selected_id": "V05",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "variables",
+                "selected_difficulty": "medium_hard",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "变量赋值",
+                    "四则运算",
+                    "百分比计算"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 3,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 3 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 8,
+                "exercise_id": "L01",
+                "true_concept": "loops",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "C03",
+                    "C04",
+                    "C05",
+                    "L01"
+                ],
+                "selected_id": "L01",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "loops",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "变量赋值",
+                    "加法",
+                    "函数返回值"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "loops",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 4,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 4 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 9,
+                "exercise_id": "L02",
+                "true_concept": "loops",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "C03",
+                    "C04",
+                    "C05",
+                    "L02"
+                ],
+                "selected_id": "L02",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "loops",
+                "selected_difficulty": "basic",
+                "selected_foundational": true,
+                "selected_prerequisites": [
+                    "while 循环",
+                    "变量更新",
+                    "列表添加元素"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "loops",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 4,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 4 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 10,
+                "exercise_id": "C03",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "C03",
+                    "C04",
+                    "C05"
+                ],
+                "selected_id": "C03",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "medium",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "比较运算",
+                    "if/elif/else"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 5,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 5 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 11,
+                "exercise_id": "C04",
+                "true_concept": "conditionals",
+                "control": "learner_led",
+                "support": null,
+                "candidate_ids": [
+                    "C04",
+                    "C05"
+                ],
+                "selected_id": "C04",
+                "selection_reason": "优先选择薄弱知识点且满足当前候选范围的题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "challenge",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "取余",
+                    "比较运算",
+                    "逻辑运算"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 5,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 5 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            },
+            {
+                "step": 12,
+                "exercise_id": "C05",
+                "true_concept": "conditionals",
+                "control": "ai_control",
+                "support": null,
+                "candidate_ids": [
+                    "C05"
+                ],
+                "selected_id": "C05",
+                "selection_reason": "目前只有一道可用题目。",
+                "selected_concept": "conditionals",
+                "selected_difficulty": "medium_hard",
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "多分支判断",
+                    "比较运算",
+                    "逻辑运算"
+                ],
+                "policy_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                },
+                "reported_confidence": null,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "conditionals",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 6,
+                    "prediction_error": 0.09000000000000002,
+                    "signed_bias": -0.30000000000000004,
+                    "alignment": "unknown",
+                    "reason": "只有 6 条记录，少于 8 条；统计值仅供查看，alignment 保持 unknown。"
+                },
+                "updated_state": {
+                    "mastery": "strong",
+                    "uncertainty": "low",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            }
+        ]
+    }
+]

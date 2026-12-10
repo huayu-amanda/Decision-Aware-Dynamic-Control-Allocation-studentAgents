@@ -1,0 +1,8 @@
+{
+    "student_id": 5,
+    "num_steps": 2,
+    "task1_accuracy": 1.0,
+    "task2_accuracy": 1.0,
+    "task4_accuracy": 1.0,
+    "has_dneuralcdm_proficiency": false
+}

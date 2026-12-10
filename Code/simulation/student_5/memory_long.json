@@ -1,0 +1,23 @@
+{
+    "significant_facts": [],
+    "learning_status": [
+        "The recent practice suggests a stable learning state. The learner should keep reinforcing concepts that appeared in recent mistakes and connect them with previously practiced concepts.",
+        "The recent practice suggests a stable learning state. The learner should keep reinforcing concepts that appeared in recent mistakes and connect them with previously practiced concepts."
+    ],
+    "knowledge_proficiency": [
+        {
+            "concept": "the motion of charged particles in a composite field (electric field, magnetic field, gravitational field)",
+            "value": null,
+            "level": "unknown"
+        },
+        {
+            "concept": "the critical and extremum problems of charged particles in magnetic fields.",
+            "value": null,
+            "level": "unknown"
+        }
+    ],
+    "practiced_knowledge": [
+        "the motion of charged particles in a composite field (electric field, magnetic field, gravitational field)",
+        "the critical and extremum problems of charged particles in magnetic fields."
+    ]
+}

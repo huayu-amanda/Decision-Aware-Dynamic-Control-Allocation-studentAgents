@@ -1,0 +1,8 @@
+{
+    "variables": 0,
+    "conditionals": 1,
+    "loops": 2,
+    "lists": 3,
+    "functions": 4,
+    "dictionaries": 5
+}

@@ -1,0 +1,492 @@
+{
+    "student_5_A": {
+        "base_student_id": 5,
+        "simulation": {
+            "simulation_id": "student_5_A",
+            "knowledge": [
+                {
+                    "concept_name": "the motion of charged particles in a composite field (electric field, magnetic field, gravitational field)",
+                    "concept_id": 226,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the critical and extremum problems of charged particles in magnetic fields.",
+                    "concept_id": 114,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion law of charged particles in a uniform magnetic field",
+                    "concept_id": 94,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion of charged particles in a straight boundary magnetic field.",
+                    "concept_id": 418,
+                    "attempts": 3,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion of charged particles in a composite field (electric field, magnetic field)",
+                    "concept_id": 610,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion of charged particles in composite fields (magnetic field, gravitational field)",
+                    "concept_id": 673,
+                    "attempts": 4,
+                    "correct": 3,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "cutting-edge technology",
+                    "concept_id": 477,
+                    "attempts": 1,
+                    "correct": 0,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "cyclotron",
+                    "concept_id": 60,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "electromagnetic flowmeter",
+                    "concept_id": 409,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "mass spectrometer",
+                    "concept_id": 657,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "faraday's law of electromagnetic induction",
+                    "concept_id": 201,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the multiple process motion of charged particles in a composite field.",
+                    "concept_id": 450,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "lorentz force",
+                    "concept_id": 65,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "mechanical equilibrium problems under the action of ampere force",
+                    "concept_id": 632,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "leng-chi's law",
+                    "concept_id": 245,
+                    "attempts": 11,
+                    "correct": 9,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "electromagnetic damping and electromagnetic driving",
+                    "concept_id": 174,
+                    "attempts": 1,
+                    "correct": 0,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "right-hand rule",
+                    "concept_id": 560,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "conditions for the generation of induced current",
+                    "concept_id": 609,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the magnetic field around the electric current and ampere's law",
+                    "concept_id": 118,
+                    "attempts": 2,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the problem of sliding rods in electromagnetic induction.",
+                    "concept_id": 178,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "electromotive force of a moving conductor",
+                    "concept_id": 653,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "superposition of magnetic fields",
+                    "concept_id": 80,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the interaction between parallel current-carrying straight conductors",
+                    "concept_id": 52,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "speed selector",
+                    "concept_id": 348,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "left-hand rule (magnetic field acting on a current-carrying conductor)",
+                    "concept_id": 497,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                }
+            ],
+            "confidence": {
+                "tendency": "overestimate",
+                "description": "Tends to report higher confidence than warranted.",
+                "source": "assumption"
+            },
+            "task_selection": {
+                "preference": "prefer_challenge",
+                "considers_learning_needs": false,
+                "considers_prerequisites": false,
+                "description": "Often chooses challenging tasks without checking prerequisites.",
+                "source": "assumption"
+            }
+        }
+    },
+    "student_5_B": {
+        "base_student_id": 5,
+        "simulation": {
+            "simulation_id": "student_5_B",
+            "knowledge": [
+                {
+                    "concept_name": "the motion of charged particles in a composite field (electric field, magnetic field, gravitational field)",
+                    "concept_id": 226,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the critical and extremum problems of charged particles in magnetic fields.",
+                    "concept_id": 114,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion law of charged particles in a uniform magnetic field",
+                    "concept_id": 94,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion of charged particles in a straight boundary magnetic field.",
+                    "concept_id": 418,
+                    "attempts": 3,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion of charged particles in a composite field (electric field, magnetic field)",
+                    "concept_id": 610,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the motion of charged particles in composite fields (magnetic field, gravitational field)",
+                    "concept_id": 673,
+                    "attempts": 4,
+                    "correct": 3,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "cutting-edge technology",
+                    "concept_id": 477,
+                    "attempts": 1,
+                    "correct": 0,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "cyclotron",
+                    "concept_id": 60,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "electromagnetic flowmeter",
+                    "concept_id": 409,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "mass spectrometer",
+                    "concept_id": 657,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "faraday's law of electromagnetic induction",
+                    "concept_id": 201,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the multiple process motion of charged particles in a composite field.",
+                    "concept_id": 450,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "lorentz force",
+                    "concept_id": 65,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "mechanical equilibrium problems under the action of ampere force",
+                    "concept_id": 632,
+                    "attempts": 2,
+                    "correct": 2,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "leng-chi's law",
+                    "concept_id": 245,
+                    "attempts": 11,
+                    "correct": 9,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "electromagnetic damping and electromagnetic driving",
+                    "concept_id": 174,
+                    "attempts": 1,
+                    "correct": 0,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "right-hand rule",
+                    "concept_id": 560,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "conditions for the generation of induced current",
+                    "concept_id": 609,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the magnetic field around the electric current and ampere's law",
+                    "concept_id": 118,
+                    "attempts": 2,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the problem of sliding rods in electromagnetic induction.",
+                    "concept_id": 178,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "electromotive force of a moving conductor",
+                    "concept_id": 653,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "superposition of magnetic fields",
+                    "concept_id": 80,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "the interaction between parallel current-carrying straight conductors",
+                    "concept_id": 52,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "speed selector",
+                    "concept_id": 348,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                },
+                {
+                    "concept_name": "left-hand rule (magnetic field acting on a current-carrying conductor)",
+                    "concept_id": 497,
+                    "attempts": 1,
+                    "correct": 1,
+                    "proficiency": null,
+                    "history_source": "data/demo/stu_logs.json",
+                    "proficiency_source": "unknown"
+                }
+            ],
+            "confidence": {
+                "tendency": "underestimate",
+                "description": "Tends to report lower confidence than warranted.",
+                "source": "assumption"
+            },
+            "task_selection": {
+                "preference": "practice_weak_topics",
+                "considers_learning_needs": true,
+                "considers_prerequisites": true,
+                "description": "Tends to select tasks based on learning needs and prerequisites.",
+                "source": "assumption"
+            }
+        }
+    }
+}

@@ -1,0 +1,183 @@
+{
+  "kc": "dictionaries",
+  "kc_name": "Dictionary Operations",
+  "language": "Python",
+  "annotation_scope": "question",
+  "annotation_source": "model_generated",
+  "questions": [
+    {
+      "id": "DICT01",
+      "title": "Get Student Name",
+      "description": "Write a function get_name(student) that takes a student dictionary and returns the value for key 'name'. Assume the key 'name' always exists.",
+      "examples": [
+        {
+          "input": "get_name({'name': 'Alice', 'age': 18})",
+          "output": "Alice"
+        }
+      ],
+      "primary_kcs": [
+        "dictionaries"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [],
+      "prerequisites": [
+        "Dictionary keys and values",
+        "Access dictionary by key",
+        "Function return value"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "DICT02",
+      "title": "Create Product Record",
+      "description": "Write a function make_product(name, price) that returns a new dictionary where 'name' maps to the product name and 'price' maps to the product price.",
+      "examples": [
+        {
+          "input": "make_product('pen', 5)",
+          "output": {
+            "name": "pen",
+            "price": 5
+          }
+        }
+      ],
+      "primary_kcs": [
+        "dictionaries"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisite_ids": [
+        "DICT01"
+      ],
+      "prerequisites": [
+        "Create dictionary",
+        "Function parameters",
+        "Function return value"
+      ],
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "DICT03",
+      "title": "Safe Score Lookup",
+      "description": "Write a function get_score(scores, name) that takes a dictionary mapping names to scores and one name. Return the corresponding score if the name exists; otherwise return None.",
+      "examples": [
+        {
+          "input": "get_score({'Alice': 85, 'Bob': 90}, 'Alice')",
+          "output": 85
+        },
+        {
+          "input": "get_score({'Alice': 85}, 'Bob')",
+          "output": null
+        }
+      ],
+      "primary_kcs": [
+        "dictionaries",
+        "conditionals"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "medium",
+      "prerequisite_ids": [
+        "DICT01",
+        "C01"
+      ],
+      "prerequisites": [
+        "Access dictionary by key",
+        "Check key existence",
+        "None"
+      ],
+      "difficulty_rank": 2,
+      "foundational": false
+    },
+    {
+      "id": "DICT04",
+      "title": "Count Word Occurrences",
+      "description": "Write a function word_counts(words) that takes a list of strings and uses loops to return a dictionary where each distinct string maps to its occurrence count. Case-sensitive. Return an empty dictionary for an empty list.",
+      "examples": [
+        {
+          "input": "word_counts(['cat', 'dog', 'cat'])",
+          "output": {
+            "cat": 2,
+            "dog": 1
+          }
+        },
+        {
+          "input": "word_counts([])",
+          "output": {}
+        }
+      ],
+      "primary_kcs": [
+        "dictionaries",
+        "loops",
+        "variables"
+      ],
+      "related_kcs": [
+        "conditionals",
+        "lists",
+        "functions"
+      ],
+      "difficulty": "medium_hard",
+      "prerequisite_ids": [
+        "DICT02",
+        "DICT03",
+        "L03"
+      ],
+      "prerequisites": [
+        "Dictionary assignment and updates",
+        "List traversal",
+        "Counter pattern"
+      ],
+      "difficulty_rank": 3,
+      "foundational": false
+    },
+    {
+      "id": "DICT05",
+      "title": "Compute Average Score per Student",
+      "description": "Write a function average_scores(records) that takes a list where each element is a dictionary containing 'name' and 'score'. The same student may appear multiple times. Use loops to return a new dictionary mapping each student's name to the arithmetic mean of all their scores. Do not modify the input. Return an empty dictionary for an empty list. Assume names are strings and scores are numeric.",
+      "examples": [
+        {
+          "input": "average_scores([{'name': 'Alice', 'score': 80}, {'name': 'Bob', 'score': 90}, {'name': 'Alice', 'score': 100}])",
+          "output": {
+            "Alice": 90.0,
+            "Bob": 90.0
+          }
+        },
+        {
+          "input": "average_scores([])",
+          "output": {}
+        }
+      ],
+      "primary_kcs": [
+        "dictionaries",
+        "loops",
+        "variables"
+      ],
+      "related_kcs": [
+        "conditionals",
+        "lists",
+        "functions"
+      ],
+      "difficulty": "challenge",
+      "prerequisite_ids": [
+        "DICT04",
+        "L03",
+        "V01"
+      ],
+      "prerequisites": [
+        "Iterate over list of dictionaries",
+        "Aggregate by key",
+        "Counter pattern",
+        "Average calculation"
+      ],
+      "difficulty_rank": 4,
+      "foundational": false
+    }
+  ]
+}

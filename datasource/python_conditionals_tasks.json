@@ -1,0 +1,174 @@
+{
+  "kc": "conditionals",
+  "kc_name": "Conditional checks",
+  "questions": [
+    {
+      "id": "C01",
+      "title": "Check Positive Number",
+      "description": "Write a function is_positive(n). Return True if n is greater than 0; otherwise return False.",
+      "examples": [
+        {
+          "input": "is_positive(5)",
+          "output": true
+        },
+        {
+          "input": "is_positive(0)",
+          "output": false
+        }
+      ],
+      "primary_kcs": [
+        "conditionals"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisites": [
+        "Comparison operators",
+        "Boolean values",
+        "Function return value"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "C02",
+      "title": "Check Even or Odd",
+      "description": "Write a function parity(n). If integer n is even, return the string 'even'; otherwise return the string 'odd'.",
+      "examples": [
+        {
+          "input": "parity(8)",
+          "output": "even"
+        },
+        {
+          "input": "parity(7)",
+          "output": "odd"
+        }
+      ],
+      "primary_kcs": [
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "basic",
+      "prerequisites": [
+        "Modulo",
+        "Comparison operators",
+        "Function return value"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 1,
+      "foundational": true
+    },
+    {
+      "id": "C03",
+      "title": "Grade Category",
+      "description": "Write a function grade(score). Return 'A' for scores >= 80; return 'B' for scores >= 60 and < 80; return 'C' for scores < 60. Assume score is between 0 and 100.",
+      "examples": [
+        {
+          "input": "grade(85)",
+          "output": "A"
+        },
+        {
+          "input": "grade(60)",
+          "output": "B"
+        },
+        {
+          "input": "grade(59)",
+          "output": "C"
+        }
+      ],
+      "primary_kcs": [
+        "conditionals"
+      ],
+      "related_kcs": [
+        "functions"
+      ],
+      "difficulty": "medium",
+      "prerequisites": [
+        "Comparison operators",
+        "if/elif/else"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 2,
+      "foundational": false
+    },
+    {
+      "id": "C04",
+      "title": "Check Leap Year",
+      "description": "Write a function is_leap_year(year). Return True if the year is divisible by 400, or divisible by 4 but not by 100; otherwise return False. Assume year is a positive integer.",
+      "examples": [
+        {
+          "input": "is_leap_year(2000)",
+          "output": true
+        },
+        {
+          "input": "is_leap_year(1900)",
+          "output": false
+        },
+        {
+          "input": "is_leap_year(2024)",
+          "output": true
+        }
+      ],
+      "primary_kcs": [
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "challenge",
+      "prerequisites": [
+        "Modulo",
+        "Comparison operators",
+        "Logical operators"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 4,
+      "foundational": false
+    },
+    {
+      "id": "C05",
+      "title": "Classify Triangle Type",
+      "description": "Write a function triangle_type(a, b, c). Return 'invalid' if the three sides cannot form a triangle; return 'equilateral' if all three sides are equal; return 'isosceles' if exactly two sides are equal; otherwise return 'scalene'. Assume a, b, and c are positive numbers. Any two sides must sum to more than the third.",
+      "examples": [
+        {
+          "input": "triangle_type(3, 3, 3)",
+          "output": "equilateral"
+        },
+        {
+          "input": "triangle_type(3, 3, 4)",
+          "output": "isosceles"
+        },
+        {
+          "input": "triangle_type(1, 2, 3)",
+          "output": "invalid"
+        }
+      ],
+      "primary_kcs": [
+        "conditionals"
+      ],
+      "related_kcs": [
+        "variables",
+        "functions"
+      ],
+      "difficulty": "medium_hard",
+      "prerequisite_ids": [
+        "C03",
+        "C04"
+      ],
+      "prerequisites": [
+        "Multi-branch conditionals",
+        "Comparison operators",
+        "Logical operators"
+      ],
+      "annotation_source": "model_generated",
+      "difficulty_rank": 3,
+      "foundational": false
+    }
+  ]
+}
