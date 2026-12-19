@@ -100,6 +100,12 @@ class TaskSelectionProfile:
     # 例如：practice_weak_topics、prefer_challenge、unknown
     preference: str = "unknown"
 
+    # 新版两轴偏好（可选）：难度偏好
+    difficulty_preference: str = ""
+
+    # 新版两轴偏好（可选）：KC 选择偏好
+    kc_selection_preference: str = ""
+
     # 学生是否倾向考虑当前学习需求。
     # None 表示未设定，不表示不会考虑。
     considers_learning_needs: bool | None = None

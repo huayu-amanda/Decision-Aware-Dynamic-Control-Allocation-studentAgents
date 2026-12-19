@@ -1,0 +1,124 @@
+{
+    "student_A_DADC": {
+        "base_student_id": 1,
+        "simulation": {
+            "simulation_id": "student_A_DADC",
+            "knowledge": [
+                {"concept_name": "variables", "concept_id": 1, "attempts": 12, "correct": 8, "proficiency": 0.62, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "conditionals", "concept_id": 2, "attempts": 10, "correct": 6, "proficiency": 0.55, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "loops", "concept_id": 3, "attempts": 9, "correct": 4, "proficiency": 0.48, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "lists", "concept_id": 4, "attempts": 11, "correct": 7, "proficiency": 0.58, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "strings", "concept_id": 5, "attempts": 8, "correct": 4, "proficiency": 0.52, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "functions", "concept_id": 6, "attempts": 8, "correct": 4, "proficiency": 0.50, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "dictionaries", "concept_id": 7, "attempts": 6, "correct": 2, "proficiency": 0.44, "history_source": "preset_python_kc", "proficiency_source": "preset"}
+            ],
+            "confidence": {
+                "tendency": "overestimate",
+                "description": "Tends to report higher confidence than warranted.",
+                "source": "preset"
+            },
+            "task_selection": {
+                "preference": "prefer_challenge",
+                "considers_learning_needs": false,
+                "considers_prerequisites": false,
+                "description": "Often chooses challenging tasks without checking prerequisites.",
+                "source": "preset"
+            }
+        }
+    },
+    "student_B_DADC": {
+        "base_student_id": 2,
+        "simulation": {
+            "simulation_id": "student_B_DADC",
+            "knowledge": [
+                {"concept_name": "variables", "concept_id": 1, "attempts": 9, "correct": 5, "proficiency": 0.54, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "conditionals", "concept_id": 2, "attempts": 8, "correct": 3, "proficiency": 0.46, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "loops", "concept_id": 3, "attempts": 8, "correct": 2, "proficiency": 0.38, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "lists", "concept_id": 4, "attempts": 7, "correct": 2, "proficiency": 0.41, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "strings", "concept_id": 5, "attempts": 7, "correct": 3, "proficiency": 0.45, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "functions", "concept_id": 6, "attempts": 7, "correct": 3, "proficiency": 0.44, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "dictionaries", "concept_id": 7, "attempts": 6, "correct": 2, "proficiency": 0.40, "history_source": "preset_python_kc", "proficiency_source": "preset"}
+            ],
+            "confidence": {
+                "tendency": "underestimate",
+                "description": "Tends to report lower confidence than warranted.",
+                "source": "preset"
+            },
+            "task_selection": {
+                "preference": "practice_weak_topics",
+                "considers_learning_needs": true,
+                "considers_prerequisites": true,
+                "description": "Prefers to revisit weak concepts and foundational tasks.",
+                "source": "preset"
+            }
+        }
+    },
+    "student_C_DADC": {
+        "base_student_id": 3,
+        "simulation": {
+            "simulation_id": "student_C_DADC",
+            "knowledge": [
+                {"concept_name": "variables", "concept_id": 1, "attempts": 10, "correct": 7, "proficiency": 0.60, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "conditionals", "concept_id": 2, "attempts": 9, "correct": 6, "proficiency": 0.58, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "loops", "concept_id": 3, "attempts": 9, "correct": 5, "proficiency": 0.52, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "lists", "concept_id": 4, "attempts": 9, "correct": 5, "proficiency": 0.53, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "strings", "concept_id": 5, "attempts": 8, "correct": 4, "proficiency": 0.50, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "functions", "concept_id": 6, "attempts": 8, "correct": 4, "proficiency": 0.50, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "dictionaries", "concept_id": 7, "attempts": 6, "correct": 3, "proficiency": 0.47, "history_source": "preset_python_kc", "proficiency_source": "preset"}
+            ],
+            "confidence": {"tendency": "roughly_aligned", "description": "Confidence roughly follows actual performance.", "source": "preset"},
+            "task_selection": {"preference": "default", "considers_learning_needs": true, "considers_prerequisites": true, "description": "Balanced task selection behavior.", "source": "preset"}
+        }
+    },
+    "student_D_DADC": {
+        "base_student_id": 4,
+        "simulation": {
+            "simulation_id": "student_D_DADC",
+            "knowledge": [
+                {"concept_name": "variables", "concept_id": 1, "attempts": 7, "correct": 2, "proficiency": 0.35, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "conditionals", "concept_id": 2, "attempts": 7, "correct": 2, "proficiency": 0.34, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "loops", "concept_id": 3, "attempts": 7, "correct": 1, "proficiency": 0.30, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "lists", "concept_id": 4, "attempts": 7, "correct": 2, "proficiency": 0.33, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "strings", "concept_id": 5, "attempts": 7, "correct": 2, "proficiency": 0.36, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "functions", "concept_id": 6, "attempts": 7, "correct": 2, "proficiency": 0.34, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "dictionaries", "concept_id": 7, "attempts": 6, "correct": 1, "proficiency": 0.29, "history_source": "preset_python_kc", "proficiency_source": "preset"}
+            ],
+            "confidence": {"tendency": "underestimate", "description": "Low confidence even on easier tasks.", "source": "preset"},
+            "task_selection": {"preference": "practice_weak_topics", "considers_learning_needs": true, "considers_prerequisites": true, "description": "Prefers easier and weak-topic practice.", "source": "preset"}
+        }
+    },
+    "student_E_DADC": {
+        "base_student_id": 5,
+        "simulation": {
+            "simulation_id": "student_E_DADC",
+            "knowledge": [
+                {"concept_name": "variables", "concept_id": 1, "attempts": 14, "correct": 12, "proficiency": 0.78, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "conditionals", "concept_id": 2, "attempts": 13, "correct": 10, "proficiency": 0.74, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "loops", "concept_id": 3, "attempts": 12, "correct": 9, "proficiency": 0.70, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "lists", "concept_id": 4, "attempts": 12, "correct": 9, "proficiency": 0.71, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "strings", "concept_id": 5, "attempts": 11, "correct": 8, "proficiency": 0.69, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "functions", "concept_id": 6, "attempts": 11, "correct": 8, "proficiency": 0.70, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "dictionaries", "concept_id": 7, "attempts": 10, "correct": 7, "proficiency": 0.66, "history_source": "preset_python_kc", "proficiency_source": "preset"}
+            ],
+            "confidence": {"tendency": "overestimate", "description": "High confidence and challenge-seeking behavior.", "source": "preset"},
+            "task_selection": {"preference": "prefer_challenge", "considers_learning_needs": false, "considers_prerequisites": true, "description": "Likes challenge tasks across multiple KCs.", "source": "preset"}
+        }
+    },
+    "student_F_DADC": {
+        "base_student_id": 6,
+        "simulation": {
+            "simulation_id": "student_F_DADC",
+            "knowledge": [
+                {"concept_name": "variables", "concept_id": 1, "attempts": 9, "correct": 6, "proficiency": 0.58, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "conditionals", "concept_id": 2, "attempts": 9, "correct": 5, "proficiency": 0.54, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "loops", "concept_id": 3, "attempts": 9, "correct": 5, "proficiency": 0.53, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "lists", "concept_id": 4, "attempts": 9, "correct": 5, "proficiency": 0.55, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "strings", "concept_id": 5, "attempts": 8, "correct": 4, "proficiency": 0.50, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "functions", "concept_id": 6, "attempts": 8, "correct": 4, "proficiency": 0.51, "history_source": "preset_python_kc", "proficiency_source": "preset"},
+                {"concept_name": "dictionaries", "concept_id": 7, "attempts": 8, "correct": 4, "proficiency": 0.50, "history_source": "preset_python_kc", "proficiency_source": "preset"}
+            ],
+            "confidence": {"tendency": "unknown", "description": "No strong confidence bias preset.", "source": "preset"},
+            "task_selection": {"preference": "default", "considers_learning_needs": true, "considers_prerequisites": true, "description": "Neutral baseline profile.", "source": "preset"}
+        }
+    }
+}

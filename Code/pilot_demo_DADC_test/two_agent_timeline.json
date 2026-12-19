@@ -1,0 +1,644 @@
+[
+    {
+        "simulation_id": "student_5_A",
+        "base_student_id": 5,
+        "confidence_tendency": "overestimate",
+        "task_selection_preference": "prefer_challenge",
+        "num_steps": 1,
+        "final_outcomes": [
+            1
+        ],
+        "success_rate": 1.0,
+        "confidence_records": [
+            {
+                "confidence": 0.9,
+                "outcome": 1
+            }
+        ],
+        "history": [
+            {
+                "step": 1,
+                "exercise_id": "V03",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "V03"
+                ],
+                "selected_id": "V03",
+                "selection_reason": "基于 KC mastery、偏好及有限图辅助信号选择题目：mastery=medium, primary_kcs=['variables'], aggregation=single_kc, rank_runtime=3, m=1.0, p=-0.1, graph_bonus=0.0, graph_reason=GRAPH_NO_ANCHOR_KCS, difficulty_pref=prefer_challenge, kc_pref=default.",
+                "selection_score_details": {
+                    "total": 0.615,
+                    "mastery_component": 1.0,
+                    "preference_component": -0.1,
+                    "difficulty_preference": "prefer_challenge",
+                    "kc_selection_preference": "default",
+                    "rank_legacy": 2,
+                    "rank_runtime": 3,
+                    "rank_system_version": "v2_6_sparse",
+                    "mastery_state": "medium",
+                    "primary_kcs": [
+                        "variables"
+                    ],
+                    "mastery_aggregation": "single_kc",
+                    "kc_mastery_details": [
+                        {
+                            "concept": "variables",
+                            "mastery_state": "medium",
+                            "mastery_score": 0.62,
+                            "mastery_evidence": 2,
+                            "mastery_source": "mastery_by_kc",
+                            "alignment_score": 1.0,
+                            "allowed_runtime_ranks": [
+                                2,
+                                3,
+                                4
+                            ]
+                        }
+                    ],
+                    "kc_weakness_details": [
+                        {
+                            "concept": "variables",
+                            "weakness_score": 0.0,
+                            "source": "missing_profile"
+                        }
+                    ],
+                    "allowed_runtime_ranks": [
+                        2,
+                        3,
+                        4
+                    ],
+                    "reason_codes": [],
+                    "warnings": [],
+                    "base_total": 0.615,
+                    "graph_bonus": 0.0,
+                    "graph_details": {
+                        "bonus": 0.0,
+                        "reason_code": "GRAPH_NO_ANCHOR_KCS",
+                        "anchor_kcs": [],
+                        "matched_pairs": [],
+                        "graph_status": null,
+                        "error_type": null
+                    }
+                },
+                "selected_concept": "variables",
+                "selected_primary_kcs": [
+                    "variables"
+                ],
+                "selected_related_kcs": [
+                    "functions",
+                    "tuples"
+                ],
+                "selected_kc_reason_codes": [],
+                "mastery_by_kc_before_answer": {
+                    "variables": {
+                        "concept": "variables",
+                        "score": 0.62,
+                        "state": "medium",
+                        "evidence": 2,
+                        "source": "prior"
+                    }
+                },
+                "selected_difficulty": "medium",
+                "estimated_success_prob": 0.52,
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "Function return value",
+                    "Integer division",
+                    "Modulo",
+                    "Tuple"
+                ],
+                "policy_state": {
+                    "mastery": "medium",
+                    "mastery_concept": "variables",
+                    "mastery_score": 0.62,
+                    "mastery_evidence": 2,
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "unknown"
+                },
+                "reported_confidence": 0.9,
+                "outcome": 1,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 0,
+                    "prediction_error": null,
+                    "signed_bias": null,
+                    "alignment": "unknown",
+                    "reason": "没有信心与结果记录。"
+                },
+                "proficiency_snapshot": {
+                    "concept": "variables",
+                    "value": 0.62,
+                    "level": "common"
+                },
+                "kc_update_details": {
+                    "primary_kcs": [
+                        "variables"
+                    ],
+                    "updates": [
+                        {
+                            "concept": "variables",
+                            "score": 0.7466666666666667,
+                            "state": "medium",
+                            "evidence": 3,
+                            "source": "prior+observed"
+                        }
+                    ],
+                    "evidence_allocations": {
+                        "variables": 1.0
+                    },
+                    "total_effective_evidence": 1.0,
+                    "signal_method": "legacy_single_kc",
+                    "reason_codes": [
+                        "SINGLE_KC_LEGACY_UPDATE"
+                    ]
+                },
+                "updated_state": {
+                    "mastery": "medium",
+                    "mastery_concept": "variables",
+                    "mastery_score": 0.7466666666666667,
+                    "mastery_evidence": 3,
+                    "known_kc_count": 1,
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            }
+        ],
+        "no_allocation": {
+            "step": 2,
+            "control": "no_allocation",
+            "reason_code": "NO_ITEM_WITHIN_MASTERY_BOUNDARY",
+            "reason": "当前 mastery 难度边界内无可选题，停止本步选题。",
+            "candidate_ids": [
+                "V01",
+                "V02",
+                "V04"
+            ],
+            "policy_state": {
+                "mastery": "medium",
+                "mastery_concept": "variables",
+                "mastery_score": 0.7466666666666667,
+                "mastery_evidence": 3,
+                "uncertainty": "high",
+                "alignment": "unknown",
+                "selection_quality": "good"
+            },
+            "selection_score_details": {
+                "rank_system_version": "v2_6_sparse",
+                "reason_code": "NO_ITEM_WITHIN_MASTERY_BOUNDARY",
+                "candidates": [
+                    {
+                        "id": "V01",
+                        "rank_runtime": 1,
+                        "mastery_state": "medium",
+                        "primary_kcs": [
+                            "variables"
+                        ],
+                        "kc_mastery_details": [
+                            {
+                                "concept": "variables",
+                                "mastery_state": "medium",
+                                "mastery_score": 0.7466666666666667,
+                                "mastery_evidence": 3,
+                                "mastery_source": "mastery_by_kc",
+                                "alignment_score": 0.6,
+                                "allowed_runtime_ranks": [
+                                    2,
+                                    3,
+                                    4
+                                ]
+                            }
+                        ],
+                        "allowed_runtime_ranks": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "reason_codes": []
+                    },
+                    {
+                        "id": "V02",
+                        "rank_runtime": 1,
+                        "mastery_state": "medium",
+                        "primary_kcs": [
+                            "variables"
+                        ],
+                        "kc_mastery_details": [
+                            {
+                                "concept": "variables",
+                                "mastery_state": "medium",
+                                "mastery_score": 0.7466666666666667,
+                                "mastery_evidence": 3,
+                                "mastery_source": "mastery_by_kc",
+                                "alignment_score": 0.6,
+                                "allowed_runtime_ranks": [
+                                    2,
+                                    3,
+                                    4
+                                ]
+                            }
+                        ],
+                        "allowed_runtime_ranks": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "reason_codes": []
+                    },
+                    {
+                        "id": "V04",
+                        "rank_runtime": 6,
+                        "mastery_state": "medium",
+                        "primary_kcs": [
+                            "variables"
+                        ],
+                        "kc_mastery_details": [
+                            {
+                                "concept": "variables",
+                                "mastery_state": "medium",
+                                "mastery_score": 0.7466666666666667,
+                                "mastery_evidence": 3,
+                                "mastery_source": "mastery_by_kc",
+                                "alignment_score": 0.4,
+                                "allowed_runtime_ranks": [
+                                    2,
+                                    3,
+                                    4
+                                ]
+                            }
+                        ],
+                        "allowed_runtime_ranks": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "reason_codes": []
+                    }
+                ]
+            }
+        },
+        "final_kc_mastery": {
+            "variables": {
+                "score": 0.7466666666666667,
+                "state": "medium",
+                "evidence": 3,
+                "source": "prior+observed"
+            }
+        },
+        "kc_evidence_events": [
+            {
+                "exercise_id": "V03",
+                "step": 1,
+                "outcome": 1,
+                "primary_kcs": [
+                    "variables"
+                ],
+                "updates": [
+                    {
+                        "concept": "variables",
+                        "score": 0.7466666666666667,
+                        "state": "medium",
+                        "evidence": 3,
+                        "source": "prior+observed"
+                    }
+                ],
+                "evidence_allocations": {
+                    "variables": 1.0
+                },
+                "total_effective_evidence": 1.0,
+                "signal_method": "legacy_single_kc",
+                "reason_codes": [
+                    "SINGLE_KC_LEGACY_UPDATE"
+                ]
+            }
+        ]
+    },
+    {
+        "simulation_id": "student_5_B",
+        "base_student_id": 5,
+        "confidence_tendency": "underestimate",
+        "task_selection_preference": "practice_weak_topics",
+        "num_steps": 1,
+        "final_outcomes": [
+            0
+        ],
+        "success_rate": 0.0,
+        "confidence_records": [
+            {
+                "confidence": 0.7,
+                "outcome": 0
+            }
+        ],
+        "history": [
+            {
+                "step": 1,
+                "exercise_id": "V03",
+                "true_concept": "variables",
+                "control": "shared_control",
+                "support": null,
+                "candidate_ids": [
+                    "V01",
+                    "V02",
+                    "V03"
+                ],
+                "selected_id": "V03",
+                "selection_reason": "基于 KC mastery、偏好及有限图辅助信号选择题目：mastery=medium, primary_kcs=['variables'], aggregation=single_kc, rank_runtime=3, m=1.0, p=-0.5, graph_bonus=0.0, graph_reason=GRAPH_NO_ANCHOR_KCS, difficulty_pref=default, kc_pref=practice_weak_topics.",
+                "selection_score_details": {
+                    "total": 0.475,
+                    "mastery_component": 1.0,
+                    "preference_component": -0.5,
+                    "difficulty_preference": "default",
+                    "kc_selection_preference": "practice_weak_topics",
+                    "rank_legacy": 2,
+                    "rank_runtime": 3,
+                    "rank_system_version": "v2_6_sparse",
+                    "mastery_state": "medium",
+                    "primary_kcs": [
+                        "variables"
+                    ],
+                    "mastery_aggregation": "single_kc",
+                    "kc_mastery_details": [
+                        {
+                            "concept": "variables",
+                            "mastery_state": "medium",
+                            "mastery_score": 0.62,
+                            "mastery_evidence": 2,
+                            "mastery_source": "mastery_by_kc",
+                            "alignment_score": 1.0,
+                            "allowed_runtime_ranks": [
+                                2,
+                                3,
+                                4
+                            ]
+                        }
+                    ],
+                    "kc_weakness_details": [
+                        {
+                            "concept": "variables",
+                            "weakness_score": 0.0,
+                            "source": "missing_profile"
+                        }
+                    ],
+                    "allowed_runtime_ranks": [
+                        2,
+                        3,
+                        4
+                    ],
+                    "reason_codes": [
+                        "MISSING_KC_KNOWLEDGE_PROFILE"
+                    ],
+                    "warnings": [],
+                    "base_total": 0.475,
+                    "graph_bonus": 0.0,
+                    "graph_details": {
+                        "bonus": 0.0,
+                        "reason_code": "GRAPH_NO_ANCHOR_KCS",
+                        "anchor_kcs": [],
+                        "matched_pairs": [],
+                        "graph_status": null,
+                        "error_type": null
+                    }
+                },
+                "selected_concept": "variables",
+                "selected_primary_kcs": [
+                    "variables"
+                ],
+                "selected_related_kcs": [
+                    "functions",
+                    "tuples"
+                ],
+                "selected_kc_reason_codes": [],
+                "mastery_by_kc_before_answer": {
+                    "variables": {
+                        "concept": "variables",
+                        "score": 0.62,
+                        "state": "medium",
+                        "evidence": 2,
+                        "source": "prior"
+                    }
+                },
+                "selected_difficulty": "medium",
+                "estimated_success_prob": 0.49,
+                "selected_foundational": false,
+                "selected_prerequisites": [
+                    "Function return value",
+                    "Integer division",
+                    "Modulo",
+                    "Tuple"
+                ],
+                "policy_state": {
+                    "mastery": "medium",
+                    "mastery_concept": "variables",
+                    "mastery_score": 0.62,
+                    "mastery_evidence": 2,
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "unknown"
+                },
+                "reported_confidence": 0.7,
+                "outcome": 0,
+                "agent_task1": "Yes",
+                "agent_task2": "variables",
+                "agent_task4": "Yes",
+                "confidence_signal": {
+                    "count": 0,
+                    "prediction_error": null,
+                    "signed_bias": null,
+                    "alignment": "unknown",
+                    "reason": "没有信心与结果记录。"
+                },
+                "proficiency_snapshot": {
+                    "concept": "variables",
+                    "value": 0.62,
+                    "level": "common"
+                },
+                "kc_update_details": {
+                    "primary_kcs": [
+                        "variables"
+                    ],
+                    "updates": [
+                        {
+                            "concept": "variables",
+                            "score": 0.6633333333333333,
+                            "state": "medium",
+                            "evidence": 3,
+                            "source": "prior+observed"
+                        }
+                    ],
+                    "evidence_allocations": {
+                        "variables": 1.0
+                    },
+                    "total_effective_evidence": 1.0,
+                    "signal_method": "legacy_single_kc",
+                    "reason_codes": [
+                        "SINGLE_KC_LEGACY_UPDATE"
+                    ]
+                },
+                "updated_state": {
+                    "mastery": "medium",
+                    "mastery_concept": "variables",
+                    "mastery_score": 0.6633333333333333,
+                    "mastery_evidence": 3,
+                    "known_kc_count": 1,
+                    "uncertainty": "high",
+                    "alignment": "unknown",
+                    "selection_quality": "good"
+                }
+            }
+        ],
+        "no_allocation": {
+            "step": 2,
+            "control": "no_allocation",
+            "reason_code": "NO_ITEM_WITHIN_MASTERY_BOUNDARY",
+            "reason": "当前 mastery 难度边界内无可选题，停止本步选题。",
+            "candidate_ids": [
+                "V01",
+                "V02",
+                "V04"
+            ],
+            "policy_state": {
+                "mastery": "medium",
+                "mastery_concept": "variables",
+                "mastery_score": 0.6633333333333333,
+                "mastery_evidence": 3,
+                "uncertainty": "high",
+                "alignment": "unknown",
+                "selection_quality": "good"
+            },
+            "selection_score_details": {
+                "rank_system_version": "v2_6_sparse",
+                "reason_code": "NO_ITEM_WITHIN_MASTERY_BOUNDARY",
+                "candidates": [
+                    {
+                        "id": "V01",
+                        "rank_runtime": 1,
+                        "mastery_state": "medium",
+                        "primary_kcs": [
+                            "variables"
+                        ],
+                        "kc_mastery_details": [
+                            {
+                                "concept": "variables",
+                                "mastery_state": "medium",
+                                "mastery_score": 0.6633333333333333,
+                                "mastery_evidence": 3,
+                                "mastery_source": "mastery_by_kc",
+                                "alignment_score": 0.6,
+                                "allowed_runtime_ranks": [
+                                    2,
+                                    3,
+                                    4
+                                ]
+                            }
+                        ],
+                        "allowed_runtime_ranks": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "reason_codes": []
+                    },
+                    {
+                        "id": "V02",
+                        "rank_runtime": 1,
+                        "mastery_state": "medium",
+                        "primary_kcs": [
+                            "variables"
+                        ],
+                        "kc_mastery_details": [
+                            {
+                                "concept": "variables",
+                                "mastery_state": "medium",
+                                "mastery_score": 0.6633333333333333,
+                                "mastery_evidence": 3,
+                                "mastery_source": "mastery_by_kc",
+                                "alignment_score": 0.6,
+                                "allowed_runtime_ranks": [
+                                    2,
+                                    3,
+                                    4
+                                ]
+                            }
+                        ],
+                        "allowed_runtime_ranks": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "reason_codes": []
+                    },
+                    {
+                        "id": "V04",
+                        "rank_runtime": 6,
+                        "mastery_state": "medium",
+                        "primary_kcs": [
+                            "variables"
+                        ],
+                        "kc_mastery_details": [
+                            {
+                                "concept": "variables",
+                                "mastery_state": "medium",
+                                "mastery_score": 0.6633333333333333,
+                                "mastery_evidence": 3,
+                                "mastery_source": "mastery_by_kc",
+                                "alignment_score": 0.4,
+                                "allowed_runtime_ranks": [
+                                    2,
+                                    3,
+                                    4
+                                ]
+                            }
+                        ],
+                        "allowed_runtime_ranks": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "reason_codes": []
+                    }
+                ]
+            }
+        },
+        "final_kc_mastery": {
+            "variables": {
+                "score": 0.6633333333333333,
+                "state": "medium",
+                "evidence": 3,
+                "source": "prior+observed"
+            }
+        },
+        "kc_evidence_events": [
+            {
+                "exercise_id": "V03",
+                "step": 1,
+                "outcome": 0,
+                "primary_kcs": [
+                    "variables"
+                ],
+                "updates": [
+                    {
+                        "concept": "variables",
+                        "score": 0.6633333333333333,
+                        "state": "medium",
+                        "evidence": 3,
+                        "source": "prior+observed"
+                    }
+                ],
+                "evidence_allocations": {
+                    "variables": 1.0
+                },
+                "total_effective_evidence": 1.0,
+                "signal_method": "legacy_single_kc",
+                "reason_codes": [
+                    "SINGLE_KC_LEGACY_UPDATE"
+                ]
+            }
+        ]
+    }
+]

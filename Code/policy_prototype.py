@@ -14,7 +14,7 @@ def _allocate_control(state: dict, eligible_tasks: list[dict]) -> dict:
     根据人工构造的学生状态和已筛选候选题，返回控制分配结果。
 
     state 字段：
-        mastery: "limited" / "strong" / "unknown"
+        mastery: "low" / "medium" / "high" / "unknown"
         uncertainty: "low" / "high" / "unknown"
         alignment: "aligned" / "misaligned" / "unknown"
         selection_quality: "good" / "poor" / "unknown"
@@ -51,7 +51,7 @@ def _allocate_control(state: dict, eligible_tasks: list[dict]) -> dict:
     shared_fallback = {
         "control": "shared_control",
         "support": None,
-        "task_ids": [task["id"] for task in eligible_tasks[:3]],
+        "task_ids": [task["id"] for task in eligible_tasks],
         "reason": "证据不足或尚不满足其他规则，提供共享选择。",
     }
 
@@ -64,13 +64,13 @@ def _allocate_control(state: dict, eligible_tasks: list[dict]) -> dict:
         return {
             "control": "shared_control",
             "support": "calibration_support",
-            "task_ids": [task["id"] for task in eligible_tasks[:3]],
+            "task_ids": [task["id"] for task in eligible_tasks],
             "reason": "信心与表现存在不一致，提供信心校准支持。",
         }
 
-    # 规则 5：知识有限、选题表现良好，提供基础题范围内的选择
+    # 规则 5：知识偏弱、选题表现良好，提供基础题范围内的选择
     if (
-        mastery == "limited"
+        mastery == "low"
         and alignment in ("aligned", "unknown")
         and selection_quality == "good"
     ):
@@ -85,10 +85,10 @@ def _allocate_control(state: dict, eligible_tasks: list[dict]) -> dict:
                 "control": "shared_control",
                 "support": "guided_autonomy",
                 "task_ids": [
-                    task["id"] for task in foundational_tasks[:3]
+                    task["id"] for task in foundational_tasks
                 ],
                 "reason": (
-                    "掌握度有限，但近期选题表现良好；"
+                    "掌握度偏弱，但近期选题表现良好；"
                     "提供基础题范围内的自主选择。"
                     "信心未知时不判断其是否校准。"
                 ),
@@ -96,9 +96,25 @@ def _allocate_control(state: dict, eligible_tasks: list[dict]) -> dict:
 
         return shared_fallback
 
-    # 规则 6：其他证据良好时，信心未知不阻止更广范围的选择
+    # 规则 6：掌握度中等时，维持共享控制并保留一定自主性。
     if (
-        mastery == "strong"
+        mastery == "medium"
+        and alignment in ("aligned", "unknown")
+        and selection_quality == "good"
+    ):
+        return {
+            "control": "shared_control",
+            "support": "guided_autonomy",
+            "task_ids": [task["id"] for task in eligible_tasks],
+            "reason": (
+                "掌握度中等，允许在受限候选集中自主选择；"
+                "继续观察后续证据再决定是否放宽到完全 learner-led。"
+            ),
+        }
+
+    # 规则 7：其他证据良好时，信心未知不阻止更广范围的选择
+    if (
+        mastery == "high"
         and alignment in ("aligned", "unknown")
         and selection_quality == "good"
     ):
@@ -205,7 +221,7 @@ def run_tests() -> None:
         {
             "name": "信心与表现不一致",
             "state": {
-                "mastery": "strong",
+                "mastery": "high",
                 "uncertainty": "low",
                 "alignment": "misaligned",
                 "selection_quality": "good",
@@ -215,9 +231,9 @@ def run_tests() -> None:
             "expected_support": "calibration_support",
         },
         {
-            "name": "知识有限但选题表现良好",
+            "name": "掌握度偏弱但选题表现良好",
             "state": {
-                "mastery": "limited",
+                "mastery": "low",
                 "uncertainty": "low",
                 "alignment": "aligned",
                 "selection_quality": "good",
@@ -227,9 +243,9 @@ def run_tests() -> None:
             "expected_support": "guided_autonomy",
         },
         {
-            "name": "证据支持更广范围选择",
+            "name": "掌握度高时支持更广范围选择",
             "state": {
-                "mastery": "strong",
+                "mastery": "high",
                 "uncertainty": "low",
                 "alignment": "aligned",
                 "selection_quality": "good",
@@ -259,7 +275,7 @@ def run_tests() -> None:
     # 测试：只有 3 条信心记录
     result = allocate_control(
         state={
-            "mastery": "strong",
+            "mastery": "high",
             "uncertainty": "low",
             "selection_quality": "good",
         },
@@ -282,7 +298,7 @@ def run_tests() -> None:
 
 
     test_state = {
-        "mastery": "strong",
+        "mastery": "high",
         "uncertainty": "low",
         "selection_quality": "good",
     }
@@ -322,10 +338,10 @@ def run_tests() -> None:
     assert result["confidence_support"]["ask_before_answer"] is True
     print("测试：达到 8 条仍不自动判断校准——通过")
 
-    # 知识有限、信心未知，但近期选题表现良好
+    # 掌握度偏弱、信心未知，但近期选题表现良好
     result = allocate_control(
         state={
-            "mastery": "limited",
+            "mastery": "low",
             "uncertainty": "low",
             "selection_quality": "good",
         },
@@ -339,7 +355,7 @@ def run_tests() -> None:
     assert result["support"] == "guided_autonomy"
     assert result["task_ids"] == ["T1", "T2"]
 
-    print("\n测试：知识有限、信心未知时提供基础题选择——通过")
+    print("\n测试：掌握度偏弱、信心未知时提供基础题选择——通过")
 
 
     print("\n全部测试通过。")
